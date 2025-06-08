@@ -14,3 +14,15 @@ Conteúdos abordados:
 * Implementação de entidades e repositórios reativos no Spring;
 * Construção de um controlador reativo e mapeamento de endpoints;
 * Configuração e verificação de um endpoint GET para retorno de stream de eventos reativos.
+
+# Segunda Aula
+
+Conteúdos abordados:
+
+* Utilizar @Service para desacoplar lógica de negócios do controlador;
+* Aplicar injeção de dependência com @Autowired ou via construtor;
+* Encapsular dados com DTO e converter entidades em DTOs;
+* Transformar entidades em DTOs usando map do Flux;
+* Implementar endpoints GET com @GetMapping e usar @PathVariable para capturar parâmetros de URL;
+* Manejar respostas HTTP com Mono.error e ResponseStatusException para tratamento de erro;
+* Criar endpoints para cadastro e exclusão de recursos com @PostMapping e @DeleteMapping.
