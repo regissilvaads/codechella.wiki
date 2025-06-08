@@ -4,7 +4,7 @@ Objetivo é construir uma API reativa para atender um site de eventos onde haver
 
 # Primeira aula:
 
-## Conteúdos abordados:
+Conteúdos abordados:
 
 * O paradigma da programação reativa e o padrão Observer;
 * A utilização do framework Spring para implementação de aplicações reativas;
